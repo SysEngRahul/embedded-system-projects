@@ -1,0 +1,41 @@
+=========================================
+      INVENTORY & HEALTH MONITOR
+=========================================
+
+Inventory Objects Found : 9
+
+-----------------------------------------
+
+Object : motherboard
+
+Present        : YES
+Manufacturer   : ASPEED
+Model          : AST2600
+
+-----------------------------------------
+
+Object : chassis
+
+Present        : YES
+
+-----------------------------------------
+
+Object : fan0
+
+Present        : YES
+
+-----------------------------------------
+
+Object : psu0
+
+Present        : NO
+
+=========================================
+
+Healthy Devices : 8
+
+Missing Devices : 1
+
+Overall Status  : WARNING
+
+=========================================
