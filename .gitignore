@@ -1,0 +1,12 @@
+*.o
+*.out
+*.a
+*.so
+*.exe
+*.log
+*.swp
+*.swo
+build/
+*.elf
+*.bin
+dashboard_arm

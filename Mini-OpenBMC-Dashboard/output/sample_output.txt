@@ -1,0 +1,32 @@
+=========================
+OPENBMC DASHBOARD
+=========================
+
+Software Images : 6
+Inventory Items : 9
+Sensors : 4
+
+=========================
+SENSOR SUMMARY
+=========================
+
+fan0      -110 RPM
+fan1      -110 RPM
+fan2      -110 RPM
+vbat      1.8765 V
+
+=========================
+INVENTORY SUMMARY
+=========================
+
+system
+chassis
+motherboard
+
+=========================
+SOFTWARE SUMMARY
+=========================
+
+active
+functional
+apply_time
