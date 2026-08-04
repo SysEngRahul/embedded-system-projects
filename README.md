@@ -4,7 +4,7 @@ A collection of Embedded Systems and OpenBMC projects developed using Embedded C
 
 ## Projects
 
-- Mini OpenBMC Dashboard ✅
+- Mini OpenBMC Dashboard 
 - Inventory & Health Monitor
 - CAN-UART-Ethernet Gateway
 - Multi-Sensor Data Logger
