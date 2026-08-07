@@ -1,0 +1,23 @@
+=========================================
+MULTI SENSOR DATA LOGGER
+=========================================
+
+Date : 22-04-2026
+Time : 17:24:18
+
+Temperature : 29.5 C
+Humidity    : 61 %
+
+Acceleration
+
+X : -0.12 g
+Y : 0.05 g
+Z : 0.98 g
+
+Gas Sensor ADC : 1875
+
+OLED Updated
+
+SD Card Log Successful
+
+=========================================
