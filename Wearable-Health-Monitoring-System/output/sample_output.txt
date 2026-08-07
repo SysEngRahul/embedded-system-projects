@@ -1,0 +1,25 @@
+Wearable Health Monitoring System
+
+Initializing MAX30100...
+
+Sensor Ready
+
+--------------------------------
+
+IR Value      : 8421
+
+Heart Rate    : 76 BPM
+
+SpO₂          : 98 %
+
+--------------------------------
+
+IR Value      : 8395
+
+Heart Rate    : 77 BPM
+
+SpO₂          : 98 %
+
+--------------------------------
+
+Monitoring...
