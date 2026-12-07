@@ -1,0 +1,24 @@
+[Unit]
+Description=IoT Industrial Condition & Calibration Monitor (ICCM)
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/iccm /etc/iccm/iccm.conf
+WorkingDirectory=/var/lib/iccm
+Restart=on-failure
+RestartSec=5
+User=iccm
+Group=iccm
+
+# Access to /dev/i2c-2 and GPIO character devices
+SupplementaryGroups=i2c gpio
+
+# Hardening (kept mild since this process needs real device access)
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

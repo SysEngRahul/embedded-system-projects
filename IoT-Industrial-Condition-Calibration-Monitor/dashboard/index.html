@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ICCM Industrial Monitor</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/paho-mqtt/1.1.0/mqttws31.min.js"></script>
+</head>
+<body>
+  <h1>ICCM Industrial Monitor</h1>
+  <div class="subtitle">Device: <span id="device-id">-</span> &middot; Last update: <span id="lastupdate">-</span></div>
+
+  <div id="status-banner" class="status-offline">CONNECTING...</div>
+
+  <div class="grid">
+    <div class="card"><div class="label">Vibration peak</div><div class="value" id="vib">--</div></div>
+    <div class="card"><div class="label">Voltage</div><div class="value" id="volt">--</div></div>
+    <div class="card"><div class="label">Temperature</div><div class="value" id="temp">--</div></div>
+    <div class="card"><div class="label">Humidity</div><div class="value" id="humidity">--</div></div>
+  </div>
+
+  <div id="log"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
