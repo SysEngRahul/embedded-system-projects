@@ -19,7 +19,7 @@ A wearable-style embedded health monitoring system developed using the Raspberry
 ## Hardware Used
 
 - Raspberry Pi Pico
-- MAX30100 Pulse Oximeter Sensor
+- MAX30102 Pulse Oximeter Sensor
 - USB UART
 
 ---
